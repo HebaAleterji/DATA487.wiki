@@ -22,6 +22,9 @@
       * Platform (R, RMkarkdown, Quarto)
       * Datasets (in detail)
       * Code (what you will develop, what you will reuse)
+      * Basics of clustering
+
+         * Kaufman, L., Rousseeuw, P. J., 2005. Finding Groups in Data: An Introduction to Cluster Analysis, New York, Wiley & Sons.
 
    * **Results***
 
