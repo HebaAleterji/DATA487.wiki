@@ -27,9 +27,9 @@
 
          * Kaufman, L., Rousseeuw, P. J., 2005. Finding Groups in Data: An Introduction to Cluster Analysis, New York, Wiley & Sons.
 
-   * **Results***
+   * **Results**
 
-   * **Conclusions***
+   * **Conclusions**
 
 
 * Start reviewing the time series packages provided by R
