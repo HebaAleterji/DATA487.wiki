@@ -11,6 +11,7 @@
 * Upload the datasets that we will use
 * Upload the Quarto document (book format, with chapters). Chapters:
    * **Introduction**: overview of time series, history, landmarks, e.g., the books
+
          * Brockwell, P. J., Davis, R. A., 1991. Time Series: Theory and Methods. 2 ed., Berlin, Springer-Verlag.
          * Box, G. E. P., Jenkins, G. M., Reinsel, G. C., 1994. Time Series Analysis: Forecasting and Control. 3 ed., Englewood Cliffs, Prentice.
       * Geral objectives
