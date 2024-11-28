@@ -17,7 +17,15 @@
       * Specific objectives
 
 
-   * 
+   * **Methodology**
+      * Platform (R, RMkarkdown, Quarto)
+      * Datasets (in detail)
+      * Code (what you will develop, what you will reuse)
+
+   * **Results***
+
+   * **Conclusions***
+
 
 * Start reviewing the time series packages provided by R
    * Start from those that provide clustering techniques, and from them back to those that process and visualise time series
