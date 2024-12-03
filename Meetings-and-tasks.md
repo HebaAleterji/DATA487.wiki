@@ -1,4 +1,4 @@
-# Firt meeting
+# First meeting
 
 # 29 November 2024
 
