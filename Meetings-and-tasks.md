@@ -10,11 +10,11 @@
    - Update the `DESCRIPTION` file and all the `README.md` files.
 
 2. **Summarize Key Literature**
-   - Review and summarize the arXiv article with a focus on datasets.
-   - Identify datasets specifically related to financial time series, with an emphasis on exchange rates.
-   - Provide a justification for focusing on exchange rates:
+   - Review and summarize the arXiv article with a focus on datasets. **Always prefer already published articles**
+   - Identify datasets related explicitly to financial time series, emphasising exchange rates.
+   - Justify focusing on exchange rates:
       1. **Temporal Dynamics**: Exchange rates display patterns such as trends, seasonality, and volatility, making them suitable candidates for time series clustering.
-      2. **Economic Significance**: Clustering exchange rates enables the grouping of currencies with similar economic or market characteristics, supporting informed decision-making.
+      2. **Economic Significance**: Clustering exchange rates enables grouping currencies with similar economic or market characteristics, supporting informed decision-making.
 
 
 3. **Dataset Preparation**
