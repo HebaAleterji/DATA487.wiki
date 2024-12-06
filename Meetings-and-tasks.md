@@ -31,7 +31,11 @@
        - Specific objectives: 
            - Write a book on those topics using Quarto, striving for reproducibility. 
            - Plots will be produced inside the QMD file whenever possible rather than loading a predefined PDF file.
-           - Know R packages that support time series clustering
+           - Know R packages that support time series clustering: 
+               1. Come up with a small set o criteria for inclusion and exclusion
+               1. Select the packages available at https://cran.r-project.org/web/views/TimeSeries.html
+               1. Provide your own categorisation of the selected packages
+               1. Describe them briefly, and decide which ones you will use
            - Tests clustering techniques that are already available
      - **Methodology**:
        - Platform: R, R Markdown, Quarto.
