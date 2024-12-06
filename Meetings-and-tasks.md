@@ -27,8 +27,12 @@
        - Include references to foundational books:
          - *Brockwell, P. J., & Davis, R. A. (1991). Time Series: Theory and Methods (2nd ed.). Berlin: Springer-Verlag.*
          - *Box, G. E. P., Jenkins, G. M., & Reinsel, G. C. (1994). Time Series Analysis: Forecasting and Control (3rd ed.). Englewood Cliffs: Prentice.*
-       - General objectives.
-       - Specific objectives.
+       General objectives: Develop confidence in using time series by focusing on their processing, visualisation, and analysis. We will not invest much time in data wrangling and forecasting.
+       - Specific objectives: 
+           - Write a book on those topics using Quarto, striving for reproducibility. 
+           - Plots will be produced inside the QMD file whenever possible rather than loading a predefined PDF file.
+           - Know R packages that support time series clustering
+           - Tests clustering techniques that are already available
      - **Methodology**:
        - Platform: R, R Markdown, Quarto.
        - Detailed description of datasets.
