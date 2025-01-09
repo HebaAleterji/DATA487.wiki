@@ -51,3 +51,7 @@
 5. **Review Time Series Packages in R**
    - Focus on packages that support clustering techniques.
    - Explore those that specialize in time series processing and visualization, working backward from clustering-focused packages.
+
+## 9 January 2025
+
+* Study silhouettes from Kaufman & Rousseeuw (2005), their definition, visualisation, interpretation, and use as a criterion for selecting clustering
