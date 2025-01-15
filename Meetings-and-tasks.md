@@ -55,3 +55,16 @@
 ## 9 January 2025
 
 * Study silhouettes from Kaufman & Rousseeuw (2005), their definition, visualisation, interpretation, and use as a criterion for selecting clustering
+
+
+## 15 January 2025
+
+- Progress with the report.
+- targets package.
+- Feature extraction ~ Dimensionality reduction.
+- Study k-medoids.
+- Study distances between points, point to cluster, between clusters. justify why, how it will be used.
+- write all experiments. 
+- 
+
+
